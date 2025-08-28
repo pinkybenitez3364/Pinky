@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <title>Wedding Invitation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        background-color: rgb(218, 234, 237);
+
+        font-family: "Georgia", serif;
+        line-height: 1.6;
+        text-align: center;
+        border: 3px solid rgb(240, 187, 233);
+      }
+      .love {
+        background-color: rgb(222, 189, 222);
+        /*height:60px;*/
+        /*padding-bottom: 40px;*/
+        border: 3px solid rgb(240, 187, 233);
+        color: rgb(252, 245, 244);
+      }
+      .navbar {
+        margin: 0 12px;
+        color: blue;
+        font-weight: bold;
+      }
+      #tableContainer,.guest-list,.card{
+        border: 3px solid rgb(240, 187, 233);
+        background-color: rgb(224, 186, 224);
+        margin: 0px 140px 0px 140px;
+        padding: 25px 0px 25px 0px;
+      }
+      .theSched {
+        margin: auto;
+        /*border: 5px solid pink;*/
+        /*height: 10px;*/
+        /*padding: 25px;*/
+        background-color: rgb(224, 186, 224);
+        border-collapse: collapse;
+      }
+      .guest-list {
+        text-align: center;
+        /*padding-left: 180px;*/
+        /*margin: 8px auto 24px;*/
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      }
+      /*This ID selector is for the Heart image on the left*/
+      #heartLeft {
+        position: absolute;
+        left: 100px;
+        top: 25px;
+        /*border: 1px solid;*/
+      }
+      #heartRight {
+        position: absolute;
+        right: 100px;
+        top: 25px;
+        /*border: 1px solid;*/
+      }
+      #Key {
+        position: relative;
+      }
+
+
+      th,
+      td {
+        border: 3px solid black; /* Outset black border */
+        padding: 0.5rem; /* Optional: Add padding for content */
+        margin:0 0 0 0;
+      }
+      .imgContainer{
+        border:3px solid black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="love">
+      <h1>
+        Sophia
+        <img
+          id="Key"
+          src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/cute/Key.png"
+          alt="cute boy cartoon"
+          width="30"
+        >
+        Daniel
+      </h1>
+      <img
+        id="heartLeft"
+        src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/cute/Heart.png"
+        alt="cute boy cartoon"
+        width="50"
+      >
+
+      <img
+        id="heartRight"
+        src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/cute/Heart.png"
+        alt="cute boy cartoon"
+        width="50"
+      >
+
+      <div class="navbar">
+        <a href="#appointment">.RSVP</a>
+        <a href="#listSchedule">.Schedule</a>
+        <a href="#guests">.Guest list</a>
+        <a href="#importantInfo">.Info</a>
+      </div>
+    </div>
+    <p class="sub">joyfully invite you to celebrate their marriage</p>
+
+    <img
+      src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/cute/CharacterPrincessGirl.png"
+      alt="girl cartoon with a crown"
+      width="100"
+    >
+
+    <img
+      src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/cute/CharacterHornGirl.png"
+      alt="cute boy cartoon"
+      width="100"
+    >
+
+    <div id="importantInfo">
+      <p>📅 Saturday June 20 2026-- 3:00pm</p>
+      <p>📍Orangerie Gardens 12 Rose Lane Antwerp</p>
+      <p>
+        <span class="code"
+          >An afternoon ceremony followed by golden-hour photos, dinner, and
+          dancing under the lights. </span
+        ><br><strong>Dress code:</strong>Garden party chic. Please arrive 15
+        minutes early.<br><strong>Note:</strong> Ceremony on the south
+        terrace; reception to follow on-site. Parking available at Garden Garage
+        P2.
+      </p>
+    </div>
+
+    <a
+      id="appointment"
+      href="mailto:sophia.and.daniel@gmail.com?subject=Wedding%20RSVP&body=Hello!%20I%20would%20love%20to%20RSVP.%0AName(s):%20%0ADietary%20notes:%20%0AThanks!"
+      >✉️ RSVP via Email
+    </a>
+
+    <h2 id="peek-title">A peek at the day</h2>
+
+    <div class="card">
+      <img class="imgContainer"
+        src="https://upload.wikimedia.org/wikipedia/commons/8/84/Palace_Gardens.jpg"
+        alt="Garden walkway lined with hedges and blooms"
+        width="100"
+      >
+      <p>🌸 Garden ceremony among blooms</p>
+
+      <img class="imgContainer"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/July_night_sky_%2835972569256%29.jpg/960px-July_night_sky_%2835972569256%29.jpg"
+        alt="Deep blue night sky with stars"
+        width="100"
+      >
+      <p>✨ String lights at dusk for dinner</p>
+      <img class="imgContainer"
+        src="https://upload.wikimedia.org/wikipedia/commons/e/eb/The_Adicts_2011_SO36_03.jpg"
+        alt="People dancing and enjoying live music"
+        width="100"
+      >
+      <p>💃 Dancing to close the night</p>
+    </div>
+
+    <h2 id="listSchedule">Schedule</h2>
+    <div id="tableContainer">
+<table class="theSched">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Event</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2:30 PM</td>
+          <td>Doors open</td>
+        </tr>
+        <tr>
+          <td>3:00 PM</td>
+          <td>Ceremony</td>
+        </tr>
+        <tr>
+          <td>4:00 PM</td>
+          <td>Photos & aperitif</td>
+        </tr>
+        <tr>
+          <td>6:00 PM</td>
+          <td>Dinner</td>
+        </tr>
+        <tr>
+          <td>8:00 PM</td>
+          <td>First dance</td>
+        </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+    
+    <h2 id="guests">Guest List</h2>
+    <div class="guest-list">
+      
+        Rachel Grean<br>
+        Rosss Geller<br>
+        Monika Geller<br>
+        Chandler Bhing<br>
+        Phoebi Buoffay<br>
+        Joey Tribbianni
+      
+    </div>
+
+    <p>
+      <a
+        href="https://maps.google.com/?q=Orangerie%20Gardens%2C%20Antwerp"
+        target="_blank"
+      >
+        📍Open location on map.</a
+      >
+      · 🎁
+      <a href="https://example.com/wishlist" target="_blank">Gift registry</a> ·
+      <a href="#top">Back to top</a>
+    </p>
+
+    <p>
+      Questions? Reply to the RSVP email. We can’t wait to celebrate with you.
+      ✨
+    </p>
+  </body>
+</html>
